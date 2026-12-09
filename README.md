@@ -1,1 +1,1 @@
-# Library management – TP 2 (with search)
+# Library management application – TP 2
