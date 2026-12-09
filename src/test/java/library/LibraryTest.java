@@ -73,6 +73,7 @@ class LibraryTest {
  void booksWithSameIsbnAreEqual() {
  assertEquals(new Book(ISBN, "A", 2000), new Book(ISBN, "B", 2001));
  }
+<<<<<<< HEAD
 
 void searchIgnoresCase() {
 assertEquals(1, library.searchByTitle("software").size());
@@ -82,4 +83,6 @@ assertEquals(1, library.searchByTitle("ENGINEERING").size());
 void searchWithNoMatchReturnsEmptyList() {
 assertTrue(library.searchByTitle("cooking").isEmpty());
 }
+=======
+>>>>>>> feature/search
 }
